@@ -59,3 +59,5 @@ class EventEmitter {
     return true;
   }
 }
+
+export default EventEmitter;
