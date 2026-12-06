@@ -5,9 +5,11 @@
 > **Time Target**: 45 Minutes  
 
 ## Objective
+
 Decouple multi-component communication using an EventEmitter / Pub-Sub event bus.
 
 ## Senior Interview Rubric & Requirements
+
 - [ ] Custom EventEmitter singleton with on(), off(), emit(), once() methods
 - [ ] Decoupled Publisher component firing custom event payloads
 - [ ] Multiple Subscriber components reacting independently to published events
@@ -15,6 +17,7 @@ Decouple multi-component communication using an EventEmitter / Pub-Sub event bus
 - [ ] Event log timeline visualizer
 
 ## Practice Guide
+
 1. Start the countdown timer in the top header.
 2. Write your implementation inside `PubsubEventComponentDrill.tsx`.
 3. Test all edge cases and keyboard interactions.
