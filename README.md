@@ -1,6 +1,6 @@
 # 🚀 90-Day FAANG & Tier-1 Senior Engineer Preparation Monorepo
 
-![Progress](https://img.shields.io/badge/Progress-17%2F69%20Tasks%20(24.6%25)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)
+![Progress](https://img.shields.io/badge/Progress-18%2F69%20Tasks%20(26.1%25)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)-brightgreen.svg)
 ![Track](https://img.shields.io/badge/Track-Senior%20Frontend%20%2F%20FullStack%20(IC5)-blue.svg)
 ![Target](https://img.shields.io/badge/Target-FAANG%20%7C%20Tier--1%20Remote-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)
@@ -13,7 +13,7 @@ A rigorous 90-day execution framework designed to prepare for **Senior Frontend 
 
 ### Progress Bar
 
-`[██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]` **24.6% Completed**
+`[██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]` **26.1% Completed**
 
 > **How to update progress**:
 > When you complete any checklist item below (change `[ ]` to `[x]`), simply run:
@@ -74,7 +74,7 @@ faang-90day-sde-prep/
 - [x] Day 8: Implement `deepClone` supporting circular references & RegExp
 - [x] Day 9: Solve Reorder List (LC 143) & Remove Nth Node From End (LC 19)
 - [x] Day 9: Implement custom `EventEmitter` (`on`, `off`, `emit`, `once`)
-- [ ] Day 10: Solve Linked List Cycle I (LC 141) & II (LC 142)
+- [x] Day 10: Solve Linked List Cycle I (LC 141) & II (LC 142)
 - [ ] Day 10: Implement `curry` and `curryWithPlaceholder`
 - [ ] Day 11: Solve Daily Temperatures (LC 739) & Next Greater Element I (LC 496)
 - [ ] Day 11: Machine Coding: Accessible Modal Dialog with Focus Trap
