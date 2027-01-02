@@ -76,7 +76,7 @@ faang-90day-sde-prep/
 - [x] Day 9: Implement custom `EventEmitter` (`on`, `off`, `emit`, `once`)
 - [x] Day 10: Solve Linked List Cycle I (LC 141) & II (LC 142)
 - [x] Day 10: Implement `curry` and `curryWithPlaceholder`
-- [ ] Day 11: Solve Daily Temperatures (LC 739) & Next Greater Element I (LC 496)
+- [x] Day 11: Solve Daily Temperatures (LC 739) & Next Greater Element I (LC 496)
 - [ ] Day 11: Machine Coding: Accessible Modal Dialog with Focus Trap
 - [ ] Day 12: Solve Largest Rectangle in Histogram (LC 84)
 - [ ] Day 12: Implement `Object.assign` and `instanceof` polyfill
